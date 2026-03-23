@@ -1,4 +1,4 @@
-File Naming Conventions
+**File Naming Conventions**
 
 Folder: 
 
@@ -11,7 +11,7 @@ Scripts:
 Scene Elements:
 
 
-Script Naming Conventions
+**Script Naming Conventions**
 
 Class Names:
 
