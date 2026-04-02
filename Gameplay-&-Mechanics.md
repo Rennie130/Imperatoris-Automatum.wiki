@@ -2,11 +2,11 @@
 * 
 
 ***
-## Primary Character (Gallienus)
+# Primary Character (Gallienus)
 * 
 
 ***
-## Secondary Character (Automatum - to be named)
+# Secondary Character (Automatum - to be named)
 * 
 
 ***
