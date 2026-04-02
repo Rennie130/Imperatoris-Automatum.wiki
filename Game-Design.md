@@ -1,4 +1,13 @@
-I apologise in advance for the history dump, it is now out of my system
+# Design Pillars
+1. You are not the Robot.
+
+2. Not over-the-top; Feasible in Setting (think MGS).
+
+3. Strategic Chaos Action. 
+
+***
+
+## Initial Design Notes
 
 * Set amid the Crisis of the Third Century (235 – 284), you play as Emperor Gallienus, who ruled first with his father Valerian from 253 to 260 and then alone from 260 to 268. This crisis nearly brought the Roman Empire to the brink of collapse. Perfect setting for oh god oh fuck these dudes won't stop invading.
 (Side note: Valerian was captured by the Persians, and one of the rumours of his execution was that he was forced to swallow molten gold - rip peepaw!)
