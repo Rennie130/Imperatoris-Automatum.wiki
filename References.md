@@ -1,0 +1,7 @@
+for any external references that may be useful
+
+## The Presentation
+[Imperatoris Automatum Powerpoint](https://github.com/user-attachments/files/26427828/Imperatoris.Automatum.Presentation.33852878.Zali.Mannion.final.pptx)
+
+## Links
+* [Ancient Roman Military Clothing](https://en.wikipedia.org/wiki/Ancient_Roman_military_clothing)
