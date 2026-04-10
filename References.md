@@ -5,3 +5,5 @@ for any external references that may be useful
 
 ## Links
 * [Ancient Roman Military Clothing](https://en.wikipedia.org/wiki/Ancient_Roman_military_clothing)
+* [Digital Map of Augustan Rome](https://www.digitalaugustanrome.org)
+* [Pompeii Layout for District Reference](https://ancientgraffiti.org/Graffiti/searchPompeii)
