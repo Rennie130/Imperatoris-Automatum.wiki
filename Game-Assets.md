@@ -22,3 +22,15 @@
 ***
 ## UI
 * 
+
+***
+## Scripts
+* GameModeManager.cs
+* CameraController.cs
+* PrimaryController.cs
+* SecondaryController.cs
+* EnemyController.cs
+* Health.cs
+* CombatBase.cs
+* MechCombat.cs
+* EnemyCombat.cs
