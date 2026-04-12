@@ -12,7 +12,7 @@
 * Tank controls
 * Meant to feel big and clunky- it is a heavy machine, it has weight
 * Rotation speed is dependent on movement speed
-* Slight acceleration and deceleration of movement - inertia and skid present to make it feel
+* Slight acceleration and deceleration of movement - inertia and skid present to make it feel good
 * Combat requires a wind-up time and a recovery time
 * 
 
