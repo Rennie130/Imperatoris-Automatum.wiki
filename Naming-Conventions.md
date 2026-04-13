@@ -9,27 +9,27 @@
 
 ## File Naming Conventions
 
-** Folder **
+**Folder**
 PascalCase
 
 Example:
 
-** Art Assets **
+**Art Assets**
 snake_case
 
 Example:
 
-** Sounds Assets ** 
+**Sounds Assets** 
 snake_case
 
 Example:
 
-** Scripts **
+**Scripts**
 PascalCase
 
 Example:
 
-** Scene Elements **
+**Scene Elements**
 PascalCase
 
 Example:
@@ -37,22 +37,22 @@ Example:
 
 ## Script Naming Conventions
 
-** Local Variables **
+**Local Variables**
 camelCase
 
 Example:
 
-** Class Names **
+**Class Names**
 PascalCase
 
 Example:
 
-** Method Names **
+**Method Names**
 PascalCase
 
 Example:
 
-** Method Parameters **
+**Method Parameters**
 camelCase
 
 Example:
