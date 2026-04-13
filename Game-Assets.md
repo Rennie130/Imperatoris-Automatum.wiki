@@ -25,12 +25,29 @@
 
 ***
 ## Scripts
-* GameModeManager.cs
-* CameraController.cs
-* PrimaryController.cs
-* SecondaryController.cs
-* EnemyController.cs
-* Health.cs
-* CombatBase.cs
-* MechCombat.cs
-* EnemyCombat.cs
+GameModeManager.cs
+* Description
+
+CameraController.cs
+* Description
+
+PrimaryController.cs
+* Description
+
+SecondaryController.cs
+* Description
+
+EnemyController.cs
+* Description
+
+Health.cs
+* Description
+
+CombatBase.cs
+* Description
+
+MechCombat.cs
+* Description
+
+EnemyCombat.cs
+* Description
