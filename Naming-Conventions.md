@@ -1,22 +1,31 @@
+**Naming Types**
+
+Camel case (camelCase)
+
+Pascal case (PascalCase)
+
+Snake case (snake_case) 
+
+
 **File Naming Conventions**
 
-Folder: 
+Folder: PascalCase
 
-Art Assets:
+Art Assets: snake_case
 
-Sounds Assets:
+Sounds Assets: snake_case
 
-Scripts:
+Scripts: PascalCase
 
-Scene Elements:
+Scene Elements: PascalCase
 
 
 **Script Naming Conventions**
 
-Class Names:
+Local Variables: camelCase
 
-Method Names:
+Class Names: PascalCase
 
-Non-Member Variable Names:
+Method Names: PascalCase
 
-Member Variable Names:
+Method Parameters: camelCase
