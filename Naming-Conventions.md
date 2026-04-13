@@ -2,9 +2,9 @@
 
 * Camel case (camelCase)
 
-Pascal case (PascalCase)
+* Pascal case (PascalCase)
 
-Snake case (snake_case) 
+* Snake case (snake_case) 
 
 
 **File Naming Conventions**
