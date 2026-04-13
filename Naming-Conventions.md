@@ -1,4 +1,4 @@
-**Naming Types**
+## Naming Types
 
 * Camel case (camelCase)
 
