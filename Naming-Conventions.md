@@ -7,25 +7,52 @@
 * Snake case (snake_case) 
 
 
-**File Naming Conventions**
+## File Naming Conventions
 
-Folder: PascalCase
+** Folder **
+PascalCase
 
-Art Assets: snake_case
+Example:
 
-Sounds Assets: snake_case
+** Art Assets **
+snake_case
 
-Scripts: PascalCase
+Example:
 
-Scene Elements: PascalCase
+** Sounds Assets ** 
+snake_case
+
+Example:
+
+** Scripts **
+PascalCase
+
+Example:
+
+** Scene Elements **
+PascalCase
+
+Example:
 
 
-**Script Naming Conventions**
+## Script Naming Conventions
 
-Local Variables: camelCase
+** Local Variables **
+camelCase
 
-Class Names: PascalCase
+Example:
 
-Method Names: PascalCase
+** Class Names **
+PascalCase
 
-Method Parameters: camelCase
+Example:
+
+** Method Names **
+PascalCase
+
+Example:
+
+** Method Parameters **
+camelCase
+
+Example:
