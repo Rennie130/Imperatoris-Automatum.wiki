@@ -1,6 +1,6 @@
 **Naming Types**
 
-Camel case (camelCase)
+* Camel case (camelCase)
 
 Pascal case (PascalCase)
 
