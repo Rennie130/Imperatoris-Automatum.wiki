@@ -17,6 +17,19 @@ Initial Emperor Concepts:
  ***
 
 Emperor Turnaround:
+
 <img width="800" height="400" alt="EmperorTurnaround" src="https://github.com/user-attachments/assets/a0e2adef-ab4a-4ae1-a162-a0485c3e2b09" />
+
+***
+
+Mech Concepts:
+
+<img width="378" height="428" alt="MechConcept" src="https://github.com/user-attachments/assets/9863b1c8-f97f-4324-a49a-3a4550e9272f" />
+<img width="350" height="300" alt="MechSkeletonConcept" src="https://github.com/user-attachments/assets/b043a0f2-279c-4b62-a5a0-32c89c70a52c" />
+<img width="271.2" height="259.4" alt="MechConcept" src="https://github.com/user-attachments/assets/8f8e4c11-de13-41c7-94d5-c772e752abea" />
+
+***
+
+Enemy Concepts
 
 
