@@ -5,8 +5,5 @@
 ***
 
 # Character Concepts
-Initial Emperor Concepts
-<img width="800" height="600" alt="Player character concepts" src="https://github.com/user-attachments/assets/0f79316a-890d-4c8d-b59f-a4a99811ab02" />
-<img width="1215" height="1620" alt="Emperor 1" src="https://github.com/user-attachments/assets/42b3ee86-f380-43ce-8731-9ef0fa358620" />
-<img width="1215" height="1620" alt="Emperor 2" src="https://github.com/user-attachments/assets/e882a8ba-52cc-44cd-b04a-386c8ee0f12d" />
-
+Initial Emperor Concepts:
+<img width="1125" height="1126" alt="Player character concepts" src="https://github.com/user-attachments/assets/770aefb7-e344-4c42-90f9-783835b83bbe" />
