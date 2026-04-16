@@ -11,3 +11,4 @@ Initial Emperor Concepts:
 <img width="254.8" height="340.2" alt="Emperor 1" src="https://github.com/user-attachments/assets/b7b289dd-75ff-4566-ac94-d343b2970ba2" />
 <img width="254.8" height="340.2" alt="Emperor 2" src="https://github.com/user-attachments/assets/6aa1167f-53ff-4a18-888a-df2f0b4051fc" />
 <img width="450" height="300" alt="CharacterConcepts" src="https://github.com/user-attachments/assets/5f195b15-9218-4d76-8d4d-2d516891f630" />
+<img width="394.2" height="324" alt="GallienusSketch" src="https://github.com/user-attachments/assets/5286479e-650b-445e-8498-907d7e94dc22" />
