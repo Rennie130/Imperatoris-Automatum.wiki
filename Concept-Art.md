@@ -17,5 +17,6 @@ Initial Emperor Concepts:
  ***
 
 Emperor Turnaround:
+<img width="800" height="400" alt="EmperorTurnaround" src="https://github.com/user-attachments/assets/a0e2adef-ab4a-4ae1-a162-a0485c3e2b09" />
 
 
