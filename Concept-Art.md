@@ -14,3 +14,7 @@ Initial Emperor Concepts:
 <img width="394.2" height="324" alt="GallienusSketch" src="https://github.com/user-attachments/assets/5286479e-650b-445e-8498-907d7e94dc22" />
 <img width="350" height="400" alt="EmperorSemi-FinalConcept" src="https://github.com/user-attachments/assets/6626d13a-23b4-4a44-913f-8fb0e1276403" />
 
+
+Emperor Turnaround:
+
+
