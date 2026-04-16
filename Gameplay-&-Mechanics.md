@@ -9,7 +9,7 @@
 ## Playstyle
 The Emperor's role is to navigate the map and position himself in strategic/optimal areas in order to be able to both see and operate his Automatum/Mech fella. Incentive to do this comes from the signal strength mechanic in which at further distances, the response time will get worse. The Emperor also has a health system to avoid having players just follow right behind the Mech at all times.
 ***
-# Secondary Character (Automatum - to be named)
+# Secondary Character (Vulcani)
 * Tank controls
 * Meant to feel big and clunky- it is a heavy machine, it has weight
 * Rotation speed is dependent on movement speed
