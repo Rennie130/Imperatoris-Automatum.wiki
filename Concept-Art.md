@@ -6,4 +6,5 @@
 
 # Character Concepts
 Initial Emperor Concepts:
+
 <img width="562.5" height="563" alt="Player character concepts" src="https://github.com/user-attachments/assets/770aefb7-e344-4c42-90f9-783835b83bbe" />
