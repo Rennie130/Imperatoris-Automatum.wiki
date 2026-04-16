@@ -32,6 +32,6 @@ Mech Concepts:
 
 Enemy Concepts
 
-<img width="3500" height="4000" alt="EnemyPeopleDesignConcept" src="https://github.com/user-attachments/assets/c72fccf3-48b5-48a7-9441-cc39d85d4b99" />
-<img width="3500" height="4000" alt="MechEnemySecondaryConcept" src="https://github.com/user-attachments/assets/37178cb1-4900-4b60-b865-c8163785ef35" />
-<img width="3500" height="4000" alt="MechEnemyShellConcept" src="https://github.com/user-attachments/assets/a3edcd3a-7904-468a-96b1-94c63c720cea" />
+<img width="350" height="400" alt="EnemyPeopleDesignConcept" src="https://github.com/user-attachments/assets/c72fccf3-48b5-48a7-9441-cc39d85d4b99" />
+<img width="350" height="400" alt="MechEnemySecondaryConcept" src="https://github.com/user-attachments/assets/37178cb1-4900-4b60-b865-c8163785ef35" />
+<img width="350" height="400" alt="MechEnemyShellConcept" src="https://github.com/user-attachments/assets/a3edcd3a-7904-468a-96b1-94c63c720cea" />
