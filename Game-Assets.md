@@ -30,7 +30,8 @@ Mech Health
 ***
 ## Scripts
 GameManager.cs
-* 
+* Manages the transition between game scenes.
+* Manages the functionality of UI buttons that activate transition between game screens and UI.
 
 GameModeManager.cs
 * Manages the switches between the perspective states and transfers control from primary controller (player) to secondary controller (mech).
