@@ -29,17 +29,24 @@ Mech Health
 
 ***
 ## Scripts
+GameManager.cs
+* 
+
 GameModeManager.cs
-* Description
+* Manages the switches between the perspective states and transfers control from primary controller (player) to secondary controller (mech).
+* Contains the code for the secondary controller signal strength.
 
 CameraController.cs
-* Description
+* Manages the camera position and behaviour depending on which perspective state it is in.
 
 PrimaryController.cs
-* Description
+* Manages the primary player object's movement, including jump and double jump. 
+* This is starting state and controller that the player can use, until the perspective is switched from primary to secondary controller.
+* Deactivated once the perspective is switched from the primary to secondary controller.
 
 SecondaryController.cs
-* Description
+* Manages the secondary mech object's movement.
+* Activated once the perspective is switched from the primary to secondary controller.
 
 EnemyController.cs
 * Description
