@@ -8,6 +8,16 @@
 * 
 
 ***
+## Scenes
+### Menu Scenes
+* MainMenu.unity
+* SenateScene.unity
+
+### Game Scenes
+* DistrictOne.unity
+* DistrictTwo.unity
+
+***
 ## Animation
 ### Character Animation
 * 
