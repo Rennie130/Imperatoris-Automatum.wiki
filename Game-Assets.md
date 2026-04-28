@@ -60,6 +60,7 @@ State.cs
 UIManager.cs
 * Responsible for toggling the UI overlays for each scene/menu (is called by the Game Manager script). 
 * Sets the cursor visibility for each scene/menu.
+* Also manages pausing/resuming.
 
 UpdateUIStats.cs
 * Responsible for updating the in-game UI to show the player, mech and district health as it changes.  
