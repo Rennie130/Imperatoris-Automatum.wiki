@@ -1,12 +1,12 @@
 ## Naming Types
 
-* Camel case (camelCase)
+Camel case (camelCase)
 - Example: examplePlayerController, maxHealthPoints, endOfFile
 
-* Pascal case (PascalCase)
+Pascal case (PascalCase)
 - Example: ExamplePlayerController, MaxHealthPoints, EndOfFile
 
-* Snake case (snake_case)
+Snake case (snake_case)
 - Example:  example_player_controller, max_health_points, end_of_file
 
 
