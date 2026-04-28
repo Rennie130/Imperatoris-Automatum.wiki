@@ -15,7 +15,7 @@
 
 ### Game Scenes
 * DistrictOne.unity
-* DistrictTwo.unity
+* TestScene.unity
 
 ***
 ## Animation
