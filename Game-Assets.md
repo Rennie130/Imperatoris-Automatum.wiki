@@ -79,20 +79,20 @@ SecondaryController.cs
 * Activated once the perspective is switched from the primary to secondary controller.
 
 EnemyController.cs
-* Description
+* 
 
 
 ### Combat
 Health.cs
-* Description
+* 
 
 CombatBase.cs
-* Description
+* 
 
 MechCombat.cs
-* Description
+* 
 
 EnemyCombat.cs
-* Description
+* 
 
 ***
