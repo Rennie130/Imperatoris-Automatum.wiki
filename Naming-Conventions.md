@@ -1,10 +1,13 @@
 ## Naming Types
 
 * Camel case (camelCase)
+- Example: examplePlayerController, maxHealthPoints, endOfFile
 
 * Pascal case (PascalCase)
+- Example: ExamplePlayerController, MaxHealthPoints, EndOfFile
 
-* Snake case (snake_case) 
+* Snake case (snake_case)
+- Example:  example_player_controller, max_health_points, end_of_file
 
 
 ## File Naming Conventions
@@ -13,31 +16,30 @@
 
 PascalCase
 
-Example:
 
 **Art Assets**
 
 snake_case
 
-Example:
+
 
 **Sounds Assets** 
 
 snake_case
 
-Example:
+
 
 **Scripts**
 
 PascalCase
 
-Example:
+
 
 **Scene Elements**
 
 PascalCase
 
-Example:
+
 
 
 ## Script Naming Conventions
@@ -46,22 +48,20 @@ Example:
 
 camelCase
 
-Example:
 
 **Class Names**
 
 PascalCase
 
-Example:
+
 
 **Method Names**
 
 PascalCase
 
-Example:
+
 
 **Method Parameters**
 
 camelCase
 
-Example:
