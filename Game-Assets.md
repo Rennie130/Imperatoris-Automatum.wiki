@@ -39,6 +39,7 @@ Mech Health
 
 ***
 ## Scripts
+### Management
 GameManager.cs
 * Manages the transition between game scenes.
 * Manages the functionality of UI buttons that activate transition between game screens and UI.
@@ -47,6 +48,23 @@ GameModeManager.cs
 * Manages the switches between the perspective states and transfers control from primary controller (player) to secondary controller (mech).
 * Contains the code for the secondary controller signal strength.
 
+DistrictManager.cs
+*
+
+MissionManager.cs
+*
+
+State.cs
+*
+
+UIManager.cs
+* Responsible for toggling the UI overlays for each scene/menu (is called by the Game Manager script). 
+* Sets the cursor visibility for each scene/menu.
+
+UpdateUIStats.cs
+* Responsible for updating the in-game UI to show the player, mech and district health as it changes.  
+
+### Movement
 CameraController.cs
 * Manages the camera position and behaviour depending on which perspective state it is in.
 
@@ -62,6 +80,8 @@ SecondaryController.cs
 EnemyController.cs
 * Description
 
+
+### Combat
 Health.cs
 * Description
 
@@ -73,3 +93,5 @@ MechCombat.cs
 
 EnemyCombat.cs
 * Description
+
+***
