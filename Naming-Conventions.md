@@ -9,7 +9,7 @@ Pascal case (PascalCase)
 Snake case (snake_case)
 - Example:  example_player_controller, max_health_points, end_of_file
 
-...
+***
 
 ## File Naming Conventions
 
@@ -41,7 +41,7 @@ PascalCase
 PascalCase
 
 
-
+***
 
 ## Script Naming Conventions
 
@@ -65,4 +65,8 @@ PascalCase
 **Method Parameters**
 
 camelCase
+
+### Code Formatting
+Headers
+* [Header] ... are used when creating variables to organise and differentiate them.
 
