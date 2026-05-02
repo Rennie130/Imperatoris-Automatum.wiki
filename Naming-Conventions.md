@@ -1,4 +1,4 @@
-# Naming Types
+## Naming Types
 
 Camel case (camelCase)
 - Example: examplePlayerController, maxHealthPoints, endOfFile
@@ -66,6 +66,8 @@ PascalCase
 
 camelCase
 
+***
+
 ## Code Formatting
 **HeaderAttribute**
 * Use this [PropertyAttribute] to add a header above some fields in the Inspector.
@@ -80,3 +82,4 @@ camelCase
 
 Note: Should methods that are created have "public void" instead of just "void" to keep it consistent? Keep created methods public?
 
+***
