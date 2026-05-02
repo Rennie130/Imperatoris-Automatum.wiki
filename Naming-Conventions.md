@@ -78,3 +78,5 @@ camelCase
 **Declaring Variables**
 * When declaring variables at the top of the script, public variables are declared first, and then private variables are declared below the public variables.
 
+Note: Should methods that are created have "public void" instead of just "void" to keep it consistent? Keep created methods public?
+
