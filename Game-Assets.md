@@ -3,10 +3,10 @@
 ## Art, Models, and Textures
 ### Character Assets
 * Mech - Maya Model:
-<img width="330.6" height="398.4" alt="Screenshot_2026-05-01_202425" src="https://github.com/user-attachments/assets/a275e346-5857-412f-8bce-046eba9a73cb" />
-<img width="187.43" height="398" alt="Screenshot_2026-05-01_202436" src="https://github.com/user-attachments/assets/6b438b3b-8e10-4a34-9c06-b438b1136de1" />
-<img width="337.85" height="398" alt="Screenshot_2026-05-01_202415" src="https://github.com/user-attachments/assets/e2b214d7-6765-4dc8-b77e-f50b6a711114" />
-<img width="243.22" height="398" alt="Screenshot_2026-05-01_202443" src="https://github.com/user-attachments/assets/b86f56ee-f963-443d-85ca-f81b94e35047" />
+<img width="297" height="358.2" alt="Screenshot_2026-05-01_202425" src="https://github.com/user-attachments/assets/a275e346-5857-412f-8bce-046eba9a73cb" />
+<img width="168.21" height="358" alt="Screenshot_2026-05-01_202436" src="https://github.com/user-attachments/assets/6b438b3b-8e10-4a34-9c06-b438b1136de1" />
+<img width="303.13" height="358" alt="Screenshot_2026-05-01_202415" src="https://github.com/user-attachments/assets/e2b214d7-6765-4dc8-b77e-f50b6a711114" />
+<img width="218.58" height="358" alt="Screenshot_2026-05-01_202443" src="https://github.com/user-attachments/assets/b86f56ee-f963-443d-85ca-f81b94e35047" />
 
 
 
