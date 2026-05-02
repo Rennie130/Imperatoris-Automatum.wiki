@@ -67,6 +67,10 @@ PascalCase
 camelCase
 
 ### Code Formatting
-Headers
-* [Header] ... are used when creating variables to organise and differentiate them.
+**HeaderAttribute**
+* Use this [PropertyAttribute] to add a header above some fields in the Inspector.
+* Used to organise and differentiate between different variables and their uses. 
+
+**SerializedFields**
+* 
 
