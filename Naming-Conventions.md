@@ -66,7 +66,7 @@ PascalCase
 
 camelCase
 
-### Code Formatting
+## Code Formatting
 **HeaderAttribute**
 * Use this [PropertyAttribute] to add a header above some fields in the Inspector.
 * Used to organise and differentiate between different variables and their uses. 
