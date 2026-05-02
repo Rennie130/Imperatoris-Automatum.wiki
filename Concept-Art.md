@@ -14,7 +14,7 @@ Initial Emperor Concepts:
 <img width="394.2" height="324" alt="GallienusSketch" src="https://github.com/user-attachments/assets/5286479e-650b-445e-8498-907d7e94dc22" />
 <img width="350" height="400" alt="EmperorSemi-FinalConcept" src="https://github.com/user-attachments/assets/6626d13a-23b4-4a44-913f-8fb0e1276403" />
 
- ***
+***
 
 Emperor Turnaround:
 
@@ -26,7 +26,13 @@ Mech Concepts:
 
 <img width="378" height="428" alt="MechConcept" src="https://github.com/user-attachments/assets/9863b1c8-f97f-4324-a49a-3a4550e9272f" />
 <img width="350" height="300" alt="MechSkeletonConcept" src="https://github.com/user-attachments/assets/b043a0f2-279c-4b62-a5a0-32c89c70a52c" />
-<img width="271.2" height="259.4" alt="MechConcept" src="https://github.com/user-attachments/assets/8f8e4c11-de13-41c7-94d5-c772e752abea" />
+<img width="271.2" height="259.4" alt="MechConcept" src="https://github.com/user-attachments/assets/8f8e4c11-de13-41c7-94d5-c772e752
+<img width="350" height="400" alt="MechShellConcept2" src="https://github.com/user-attachments/assets/385d1a46-8ebd-409a-8e5d-5f5c689d31b6" />
+abea" />
+
+***
+
+Emperor Turnaround:
 
 ***
 
