@@ -9,6 +9,7 @@ Pascal case (PascalCase)
 Snake case (snake_case)
 - Example:  example_player_controller, max_health_points, end_of_file
 
+...
 
 ## File Naming Conventions
 
