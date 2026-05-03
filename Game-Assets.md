@@ -85,20 +85,44 @@ SecondaryController.cs
 * Activated once the perspective is switched from the primary to secondary controller.
 
 EnemyController.cs
-* 
+* Handles the Enemy AI behaviour and state system.
 
 
 ### Combat
+HealthBase.cs
+* Acts as the central damage-handling system for all destructible entities.
+* Shared health logic for all entities.
+* Stores health values.
+* Applies damage logic.
+* Triggers death conditions.
+* Requires derived classes to define their own Die() function.
+
+Damageable
+* Defines a universal contract for anything that can take damage.
+* Ensures all damageable objects implement a consistent method.
+* Only guarantees that a class can receive damage.
+
 Health.cs
-* 
+* Implements standard animate object behaviour (player, mech, enemies)
+* Handles death behaviour for characters.
+* Disables movement, physics, and interactions on death.
+* Acts as a standard "unit health" system.
+
+Building.cs
+* Handles destructive inanimate objects such as buildings and structures.
+* Tracks structural integrity.
+* Handles destruction and removal from world systems.
 
 CombatBase.cs
-* 
+* Acts as the bridge between attack logic and health systems.
+* Detects hit targets (via overlap or triggers)
+* Applies damage through Damageable.cs
+* Handles attack timing (wind-up, hit frame, recovery)
 
 MechCombat.cs
-* 
+* Links to CombatBase.cs.
 
 EnemyCombat.cs
-* 
+* Links to CombatBase.cs.
 
 ***
