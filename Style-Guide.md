@@ -1,5 +1,5 @@
 # Overall Style
-* 
+<img width="200" height="200" alt="moodboard" src="https://github.com/user-attachments/assets/06647bb8-c1b2-4a6b-a9c1-a406b6486e6d" />
 
 ## Aesthetics
 * Imperatoris Automatum aims to replicate the graphical style of PS2 games, so our 3D assets will be following typical modeling and texturing practices from that era.
