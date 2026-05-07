@@ -85,6 +85,8 @@ The Automatum is the Imperator's main combat tool and acts as the physical embod
 * Only melee (for now). Ancient Rome doesn't yet have a stick big enough for a javelin.
 * Wind-up -> impact -> recovery
 * Heavy impact feel
+* Simple 1->2->3 hit combo with scaling damage
+* Attack lunge and knockback
 
 ### Environmental Interaction
 * Can destroy buildings
