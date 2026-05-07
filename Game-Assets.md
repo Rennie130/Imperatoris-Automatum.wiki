@@ -71,6 +71,9 @@ UIManager.cs
 UpdateUIStats.cs
 * Responsible for updating the in-game UI to show the player, mech and district health as it changes.  
 
+HitStopManager.cs
+* Adds a very subtle little freeze frame on every hit to enhance the combat.
+
 ### Movement
 CameraController.cs
 * Manages the camera position and behaviour depending on which perspective state it is in.
@@ -124,5 +127,9 @@ MechCombat.cs
 
 EnemyCombat.cs
 * Links to CombatBase.cs.
+
+CollateralDamageZone.cs
+* Is on the EnemyBase prefab to damage the player if they get too close.
+* Damages only the Imperator, not the Automatum.
 
 ***
