@@ -27,7 +27,6 @@ In game screenshots:
 ### Menu Scenes
 * MainMenu.unity
 * SenateScene.unity
-<img width="538.8" height="300.45" alt="Screenshot 2026-05-09 231729" src="https://github.com/user-attachments/assets/5ce2fbc5-c315-4cc9-b1fd-53bd916d7124" />
 
 ### Game Scenes
 * DistrictOne.unity
@@ -56,6 +55,7 @@ All UI objects are located under the GameManager.prefab.
 * QuitButton (linked to GameManager.cs script)
 * TutorialText (1)
 * TutorialText (2)
+<img width="538.8" height="300.45" alt="Screenshot 2026-05-09 231729" src="https://github.com/user-attachments/assets/5ce2fbc5-c315-4cc9-b1fd-53bd916d7124" />
 
 ### LevelUI
 
