@@ -69,7 +69,7 @@ camelCase
 ***
 
 ## Code Formatting
-**HeaderAttribute**
+**Header Attribute**
 * Use this [PropertyAttribute] to add a header above some fields in the Inspector.
 * Used to organise and differentiate between different variables and their uses. 
 * Keep these at the top of the script where these variables should be declared.
