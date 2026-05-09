@@ -43,3 +43,14 @@ Enemy Concepts
 <img width="350" height="400" alt="MechEnemySecondaryConcept" src="https://github.com/user-attachments/assets/37178cb1-4900-4b60-b865-c8163785ef35" />
 <img width="350" height="400" alt="MechEnemyShellConcept" src="https://github.com/user-attachments/assets/a3edcd3a-7904-468a-96b1-94c63c720cea" />
 <img width="350" height="400" alt="MechEnemyShellConcept2" src="https://github.com/user-attachments/assets/1503ece5-5888-4d38-a601-7772da526ce7" />
+
+***
+
+Textures
+
+<img width="409.6" height="409.6" alt="CubeBuilding1Textures" src="https://github.com/user-attachments/assets/f927d9c2-cb16-420b-b1df-569b465dbeb2" />
+<img width="409.6" height="409.6" alt="CubeBuilding2Texture" src="https://github.com/user-attachments/assets/7a167f3f-417c-405c-80f0-09798d0215d5" />
+<img width="409.6" height="409.6" alt="CubeBuilding3Texture" src="https://github.com/user-attachments/assets/ad63749d-688b-4b9f-822d-4214caa854b4" />
+<img width="409.6" height="409.6" alt="CubeBuilding4Texture" src="https://github.com/user-attachments/assets/19dec2f5-ca3c-43f6-a50f-96a224be4d97" />
+<img width="409.6" height="409.6" alt="CubeBuilding5Texture" src="https://github.com/user-attachments/assets/a49b7378-e7c8-473f-9f51-68287a99db0f" />
+<img width="409.6" height="409.6" alt="PillarsTexture" src="https://github.com/user-attachments/assets/2f7620b4-20bf-49ac-94a9-d592c3831f4c" />
