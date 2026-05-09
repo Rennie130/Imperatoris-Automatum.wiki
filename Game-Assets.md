@@ -88,7 +88,7 @@ GameModeManager.cs
 * Contains the code for the secondary controller signal strength.
 
 DistrictManager.cs
-* Is responsible for calculating the District health. 
+* Responsible for calculating the District health. 
 * Manages the loss condition when the District health reaches zero.
 
 MissionManager.cs
@@ -105,7 +105,7 @@ UIManager.cs
 * Also manages pausing/resuming.
 
 UpdateUIStats.cs
-* Responsible for updating the in-game UI to show the player, mech and district health as it changes.  
+* Responsible for updating the in-game UI to show the Player, Mech and District Health, as well as the Secondary Controller's Signal Strength as it changes.  
 
 HitStopManager.cs
 * Adds a very subtle little freeze frame on every hit to enhance the combat.
