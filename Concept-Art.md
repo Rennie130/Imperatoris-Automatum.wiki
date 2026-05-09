@@ -46,11 +46,17 @@ Enemy Concepts
 
 ***
 
-#Textures
-
+# Textures
 <img width="409.6" height="409.6" alt="CubeBuilding1Textures" src="https://github.com/user-attachments/assets/f927d9c2-cb16-420b-b1df-569b465dbeb2" />
 <img width="409.6" height="409.6" alt="CubeBuilding2Texture" src="https://github.com/user-attachments/assets/7a167f3f-417c-405c-80f0-09798d0215d5" />
 <img width="409.6" height="409.6" alt="CubeBuilding3Texture" src="https://github.com/user-attachments/assets/ad63749d-688b-4b9f-822d-4214caa854b4" />
 <img width="409.6" height="409.6" alt="CubeBuilding4Texture" src="https://github.com/user-attachments/assets/19dec2f5-ca3c-43f6-a50f-96a224be4d97" />
 <img width="409.6" height="409.6" alt="CubeBuilding5Texture" src="https://github.com/user-attachments/assets/a49b7378-e7c8-473f-9f51-68287a99db0f" />
 <img width="409.6" height="409.6" alt="PillarsTexture" src="https://github.com/user-attachments/assets/2f7620b4-20bf-49ac-94a9-d592c3831f4c" />
+
+***
+
+# Environment
+<img width="334" height="512" alt="district_one_early_draft_01" src="https://github.com/user-attachments/assets/b08467db-56ad-458e-856b-00ea9c66713a" />
+<img width="354.5" height="512" alt="district_one_early_draft_02" src="https://github.com/user-attachments/assets/38373e91-d7bf-46b9-87d1-3c67cd7be65f" />
+<img width="335" height="512" alt="district_one_early_draft_03" src="https://github.com/user-attachments/assets/d0c6947c-b052-42c4-8cdf-5aa809985ff5" />
