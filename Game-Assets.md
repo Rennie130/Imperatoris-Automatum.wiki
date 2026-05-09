@@ -2,12 +2,13 @@
 
 ## Art, Models, and Textures
 ### Character Assets
-* Mech Model: *add file name
+* Mech Model: Mech.fbx
 <img width="237.6" height="286.4" alt="Screenshot_2026-05-01_202425" src="https://github.com/user-attachments/assets/a275e346-5857-412f-8bce-046eba9a73cb" />
 <img width="134.21" height="286" alt="Screenshot_2026-05-01_202436" src="https://github.com/user-attachments/assets/6b438b3b-8e10-4a34-9c06-b438b1136de1" />
 <img width="242.06" height="286" alt="Screenshot_2026-05-01_202415" src="https://github.com/user-attachments/assets/e2b214d7-6765-4dc8-b77e-f50b6a711114" />
 <img width="174.16" height="286" alt="Screenshot_2026-05-01_202443" src="https://github.com/user-attachments/assets/b86f56ee-f963-443d-85ca-f81b94e35047" />
 
+*In game screenshots:
 
 ### Environment Assets
 * 
