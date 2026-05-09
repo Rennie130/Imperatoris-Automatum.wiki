@@ -46,7 +46,7 @@ Enemy Concepts
 
 ***
 
-Textures
+#Textures
 
 <img width="409.6" height="409.6" alt="CubeBuilding1Textures" src="https://github.com/user-attachments/assets/f927d9c2-cb16-420b-b1df-569b465dbeb2" />
 <img width="409.6" height="409.6" alt="CubeBuilding2Texture" src="https://github.com/user-attachments/assets/7a167f3f-417c-405c-80f0-09798d0215d5" />
