@@ -8,7 +8,7 @@
 <img width="242.06" height="286" alt="Screenshot_2026-05-01_202415" src="https://github.com/user-attachments/assets/e2b214d7-6765-4dc8-b77e-f50b6a711114" />
 <img width="174.16" height="286" alt="Screenshot_2026-05-01_202443" src="https://github.com/user-attachments/assets/b86f56ee-f963-443d-85ca-f81b94e35047" />
 
-*In game screenshots:
+* In game screenshots:
 
 ### Environment Assets
 * 
