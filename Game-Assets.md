@@ -9,10 +9,13 @@
 <img width="174.16" height="286" alt="Screenshot_2026-05-01_202443" src="https://github.com/user-attachments/assets/b86f56ee-f963-443d-85ca-f81b94e35047" />
 
 * In game screenshots:
+
 Player
+
 <img width="538.4" height="262" alt="Screenshot 2026-05-09 222904" src="https://github.com/user-attachments/assets/d485c05b-0835-4459-aac3-8777cd870210" />
 
 Enemy
+
 <img width="537.6" height="252.8" alt="Screenshot 2026-05-09 222942" src="https://github.com/user-attachments/assets/e492aa8f-34a3-4b3a-b4e7-bb3a6d613f55" />
 
 ***
