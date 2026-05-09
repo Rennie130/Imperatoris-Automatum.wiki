@@ -9,7 +9,6 @@
 <img width="174.16" height="286" alt="Screenshot_2026-05-01_202443" src="https://github.com/user-attachments/assets/b86f56ee-f963-443d-85ca-f81b94e35047" />
 
 
-
 ### Environment Assets
 * 
 
@@ -34,24 +33,48 @@
 ### Enemy Animation
 * 
 
-
 ***
 ## UI
-* All UI objects are located under the GameManager.prefab.
+All UI objects are located under the GameManager.prefab.
 
 ### MainMenuUI
+
+* RobertImage
+* MainText
+* StartButton (linked to GameManager.cs script)
+* QuitButton (linked to GameManager.cs script)
+* TutorialText (1)
+* TutorialText (2)
+
 ### LevelUI
 
-* PlayerHealthScrollbar
-* SignalStrengthScrollbar
-* MechHealthScrollbar
-* DistrictHealthScrollbar
+* PlayerHealthScrollbar (Red)
+* MechHealthScrollbar (Red)
+* SignalStrengthScrollbar (Blue)
+* DistrictHealthScrollbar (Green)
 
-### GameOverUI
+The stats text displayed on the scrollbars is updated in the UpdateUIStats.cs script.
 
 ### PauseMenuUI
 
+* PauseText
+* ResumeButton (linked to UIManager.cs)
+* MainMenuButton (linked to GameManager.cs)
+* QuitButton (linked to GameManager.cs)
+
+### GameOverUI
+
+* YouLoseText
+* RestartButton (linked to GameManager.cs)
+* MainMenuButton (linked to GameManager.cs)
+* QuitButton (Linked to GameManager.cs)
+
 ### LevelCompletedUI
+
+* CongratulationsText
+* RestartButton (linked to GameManager.cs)
+* MainMenuButton (linked to GameManager.cs)
+* QuitButton (linked to GameManager.cs)
 
 ***
 ## Scripts
@@ -65,13 +88,16 @@ GameModeManager.cs
 * Contains the code for the secondary controller signal strength.
 
 DistrictManager.cs
-*
+* Is responsible for calculating the District health. 
+* Manages the loss condition when the District health reaches zero.
 
 MissionManager.cs
-*
+* Responsible for spawning new waves of enemies.
+* Manages the win condition when all waves of enemies have been destroyed.
 
 State.cs
-*
+* A state machine script. 
+* Is referenced by the EnemyController.cs script to change the enemy behaviour state (Patrol, Chase, and Attack).
 
 UIManager.cs
 * Responsible for toggling the UI overlays for each scene/menu (is called by the Game Manager script). 
@@ -99,7 +125,6 @@ SecondaryController.cs
 
 EnemyController.cs
 * Handles the Enemy AI behaviour and state system.
-
 
 ### Combat
 HealthBase.cs
