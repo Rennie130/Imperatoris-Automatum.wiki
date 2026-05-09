@@ -74,12 +74,7 @@ camelCase
 * Used to organise and differentiate between different variables and their uses. 
 * Keep these at the top of the script where these variables should be declared.
 
-**SerializedFields**
-* 
-
 **Declaring Variables**
 * When declaring variables at the top of the script, public variables are declared first, and then private variables are declared below the public variables.
-
-Note: Should methods that are created have "public void" instead of just "void" to keep it consistent? Keep created methods public?
 
 ***
