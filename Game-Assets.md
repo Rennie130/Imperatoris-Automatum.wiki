@@ -10,11 +10,11 @@
 
 * In game screenshots:
 
-Player
+- Player
 
 <img width="538.4" height="262" alt="Screenshot 2026-05-09 222904" src="https://github.com/user-attachments/assets/d485c05b-0835-4459-aac3-8777cd870210" />
 
-Enemy
+- Enemy
 
 <img width="537.6" height="252.8" alt="Screenshot 2026-05-09 222942" src="https://github.com/user-attachments/assets/e492aa8f-34a3-4b3a-b4e7-bb3a6d613f55" />
 
