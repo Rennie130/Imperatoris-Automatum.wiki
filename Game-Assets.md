@@ -27,6 +27,7 @@ In game screenshots:
 ### Menu Scenes
 * MainMenu.unity
 * SenateScene.unity
+<img width="538.8" height="300.45" alt="Screenshot 2026-05-09 231729" src="https://github.com/user-attachments/assets/5ce2fbc5-c315-4cc9-b1fd-53bd916d7124" />
 
 ### Game Scenes
 * DistrictOne.unity
@@ -35,7 +36,7 @@ In game screenshots:
 ***
 ## Animation
 ### Character Animation
-* Walk.anim (not implemented yet)
+* Walk.anim (not implemented)
 
 ### Automatum Animation
 * Plap.anim
@@ -62,6 +63,7 @@ All UI objects are located under the GameManager.prefab.
 * MechHealthScrollbar (Red)
 * SignalStrengthScrollbar (Blue)
 * DistrictHealthScrollbar (Green)
+
 
 The stats text displayed on the scrollbars is updated in the UpdateUIStats.cs script.
 
