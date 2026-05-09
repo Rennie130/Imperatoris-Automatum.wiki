@@ -25,7 +25,7 @@
 ***
 ## Animation
 ### Character Animation
-* Walk.anim (not implemented)
+* Walk.anim (not implemented yet)
 
 ### Automatum Animation
 * Plap.anim
