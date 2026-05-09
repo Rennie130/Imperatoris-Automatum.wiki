@@ -37,11 +37,21 @@
 
 ***
 ## UI
-District Health
+* All UI objects are located under the GameManager.prefab.
 
-Player Health
+### MainMenuUI
+### LevelUI
 
-Mech Health
+* PlayerHealthScrollbar
+* SignalStrengthScrollbar
+* MechHealthScrollbar
+* DistrictHealthScrollbar
+
+### GameOverUI
+
+### PauseMenuUI
+
+### LevelCompletedUI
 
 ***
 ## Scripts
