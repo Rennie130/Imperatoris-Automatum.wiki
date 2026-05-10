@@ -4,6 +4,8 @@
 ## Aesthetics
 * Imperatoris Automatum aims to replicate the graphical style of PS2 games, so our 3D assets will be following typical modeling and texturing practices from that era.
 
+DISCLAIMER: Current prototype does not reflect the standards for the textures, polycount and general visual aesthetics
+
 ## Modelling Standards
 Imperatoris Automatum aims to follow typical poly counts of games from the early 2000s era.
 - Character Models - 1500 - 6000 polycount
@@ -22,10 +24,4 @@ Imperatoris Automatum aims to follow typical texturing standards of games from t
 - Tileable textures
 - Avoid modern post processing effects
 - Bake lighting
-
-
-DISCLAIMER: Current prototype does not reflect the standards for the textures, polycount and general visual aesthetics
-
-
 ***
-to be filled out
