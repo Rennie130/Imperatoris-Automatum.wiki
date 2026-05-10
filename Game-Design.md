@@ -5,6 +5,34 @@
 
 3. Strategic Chaos Action. 
 
+# Personas
+### Michael
+**Age**: 30s-40s
+
+**Job**: some sort of Contractor
+
+**Quote**: _"This time I'm really gonna do it."_
+
+**He LOVES**: EDF, Quake, Animal Crossing (and games like it), Halo
+
+**He HATES**: I forgot if we came up with something he hates
+
+> Michael is a chill, casual gamer who just wants to unwind after a long day's work; he enjoys strategy and nostalgia.
+
+
+### Lily
+**Age**: 20s
+
+**Job**: full-time Uni student
+
+**Quote**: _"Oooo, Steam sale!"_
+
+**She LOVES**: Relatively niche games; I thought she had more likes, but I guess not? I'll just say Silent Hill 3 specifically for no reason.
+
+**She HATES**: Anything with long, unskippable dialogue/cutscenes; Animal Crossing (and games like it)
+
+> Lily enjoys unique gameplay; she's there for the action more than the strategy. Brute forces her way through games.
+
 ***
 
 # Initial Design Notes
