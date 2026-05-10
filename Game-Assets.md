@@ -65,6 +65,7 @@ All UI objects are located under the GameManager.prefab.
 * SignalStrengthScrollbar (Blue)
 * DistrictHealthScrollbar (Green)
 
+<img width="509" height="288" alt="Screenshot 2026-05-10 134003" src="https://github.com/user-attachments/assets/8c33e170-6ca1-4432-b1cf-9748db0ecaa0" />
 
 The stats text displayed on the scrollbars is updated in the UpdateUIStats.cs script.
 
