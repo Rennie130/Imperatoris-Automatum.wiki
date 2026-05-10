@@ -64,7 +64,6 @@ All UI objects are located under the GameManager.prefab.
 * MechHealthScrollbar (Red)
 * SignalStrengthScrollbar (Blue)
 * DistrictHealthScrollbar (Green)
-
 <img width="509" height="288" alt="Screenshot 2026-05-10 134003" src="https://github.com/user-attachments/assets/8c33e170-6ca1-4432-b1cf-9748db0ecaa0" />
 
 The stats text displayed on the scrollbars is updated in the UpdateUIStats.cs script.
@@ -75,6 +74,7 @@ The stats text displayed on the scrollbars is updated in the UpdateUIStats.cs sc
 * ResumeButton (linked to UIManager.cs)
 * MainMenuButton (linked to GameManager.cs)
 * QuitButton (linked to GameManager.cs)
+<img width="560" height="317" alt="Screenshot 2026-05-10 133211" src="https://github.com/user-attachments/assets/a72c684d-fcc8-4aca-91c9-d6e751b8b263" />
 
 ### GameOverUI
 
@@ -82,6 +82,7 @@ The stats text displayed on the scrollbars is updated in the UpdateUIStats.cs sc
 * RestartButton (linked to GameManager.cs)
 * MainMenuButton (linked to GameManager.cs)
 * QuitButton (Linked to GameManager.cs)
+<img width="561" height="313" alt="Screenshot 2026-05-10 133753" src="https://github.com/user-attachments/assets/3ffba503-01da-4fe0-b4a4-6ff2a717bf3a" />
 
 ### LevelCompletedUI
 
@@ -89,6 +90,7 @@ The stats text displayed on the scrollbars is updated in the UpdateUIStats.cs sc
 * RestartButton (linked to GameManager.cs)
 * MainMenuButton (linked to GameManager.cs)
 * QuitButton (linked to GameManager.cs)
+<img width="561" height="312" alt="Screenshot 2026-05-10 133704" src="https://github.com/user-attachments/assets/44afa662-04ee-436e-a3e7-9893e8d693f6" />
 
 ***
 ## Scripts
