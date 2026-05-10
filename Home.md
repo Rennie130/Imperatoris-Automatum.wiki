@@ -1,7 +1,7 @@
 Welcome to the Imperatoris Automatum wiki!
 
 ***
-# CONTENTS
+## CONTENTS
 * [Concept Art](https://github.com/Rennie130/Imperatoris-Automatum/wiki/Concept-Art)
 * [Game Assets](https://github.com/Rennie130/Imperatoris-Automatum/wiki/Game-Assets)
 * [Game Design](https://github.com/Rennie130/Imperatoris-Automatum/wiki/Game-Design)
