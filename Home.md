@@ -1,1 +1,1 @@
-Welcome to the Imperatoris-Automatum wiki!
+Welcome to the Imperatoris Automatum wiki!
