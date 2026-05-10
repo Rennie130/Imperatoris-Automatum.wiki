@@ -51,7 +51,7 @@ As District One is intended to be a tutorial, thought has been put into creating
 
 
 
-* Since the player must be mindful of the signal strength care has to be put into ensuring the player is able to maintain a good distance to the automatum even at higher ground within main zones of the stage.
+* Since the player must be mindful of the signal strength care has to be put into ensuring the player is able to maintain a good distance to the Automatum even at higher ground within main zones of the stage.
 
 <img width="867" height="495" alt="image" src="https://github.com/user-attachments/assets/74cf0676-432f-4767-ba1a-3bf674fb607d" />
 
