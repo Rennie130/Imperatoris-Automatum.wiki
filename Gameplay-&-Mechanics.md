@@ -60,7 +60,7 @@ The Imperator does not directly engage in combat. Instead, he functions as the e
 
 ### High Vulnerability
 * Cannot fight enemies directly
-* Will take damage from: Collateral; Environment hazards; Falling or unsafe positioning (eventually this will happen but not right now)
+* Will take damage from: Collateral; Environment hazards; Falling or unsafe positioning (currently, only a very primitive collateral is implemented)
 
 ### Automatum Dependency
 * All offensive power is delegated to the Automatum
