@@ -18,6 +18,7 @@ In game screenshots:
 ***
 
 ### Environment Assets
+* All of the current environment assets are objects created with Unity's ProBuilder package.
 * In game screenshots:
 <img width="538.8" height="264.4" alt="Screenshot 2026-05-09 223106" src="https://github.com/user-attachments/assets/0f8abf57-ce1e-4256-ba8d-45b8796886c0" />
 
