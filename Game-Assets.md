@@ -36,7 +36,7 @@ In game screenshots:
 ***
 ## Animation
 ### Character Animation
-* Walk.anim (not implemented)
+* Run.anim (not implemented)
 
 ### Automatum Animation
 * Plap.anim
