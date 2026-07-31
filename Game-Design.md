@@ -1,37 +1,37 @@
 # Design Pillars
-1. You are not the Robot.
+1. Command Automata
+> You are Not the Robot
 
-2. Not over-the-top; Feasible in Setting (think MGS).
+2. Intentional Heavy Combat
+> Commitment to your attacks
 
-3. Strategic Chaos Action. 
+3. Aesthetics
+> It's just like Ancient Rome!
 
 # Personas
-### Michael
-**Age**: 30s-40s
+### Dennis
+**Age**: mid 20s - 30s
 
 **Job**: some sort of Contractor
 
 **Quote**: _"This time I'm really gonna do it."_
 
-**He LOVES**: EDF, Quake, Animal Crossing (and games like it), Halo
+**He LOVES**: Tekken 4, Resident Evil 4, Silent Hill 4: The Room
 
-**He HATES**: I forgot if we came up with something he hates
-
-> Michael is a chill, casual gamer who just wants to unwind after a long day's work; he enjoys strategy and nostalgia.
+> Dennis likes nostalgic games preferably from the PS2 era or early 2000's aesthetic type games.
 
 
-### Lily
+
+### Dee
 **Age**: 20s
 
 **Job**: full-time Uni student
 
-**Quote**: _"Oooo, Steam sale!"_
+**Quote**: _"quote pending"_
 
-**She LOVES**: Relatively niche games; I thought she had more likes, but I guess not? I'll just say Silent Hill 3 specifically for no reason.
+**She LOVES**: Assassin's Creed (Ezio Trilogy), Red Dead Redemption, Crusader Kings III
 
-**She HATES**: Anything with long, unskippable dialogue/cutscenes; Animal Crossing (and games like it)
-
-> Lily enjoys unique gameplay; she's there for the action more than the strategy. Brute forces her way through games.
+> Dee enjoys games with a focus on historical period pieces, displayed as environmental world-building.
 
 ***
 
