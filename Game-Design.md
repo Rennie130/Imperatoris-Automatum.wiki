@@ -1,5 +1,5 @@
 # Design Pillars
-1. Command Automata
+1. Command Automatum
 > You are Not the Robot
 
 2. Intentional Heavy Combat
