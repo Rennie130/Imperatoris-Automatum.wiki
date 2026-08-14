@@ -2,12 +2,12 @@
 
 Link to Devlog: https://rennie130.itch.io/imperatoris-automatum
 
-### Press Kit
+# Press Kit
 ***
 
-### Concepts
+# Concepts
 ***
 
-### Final 
+# Final 
 ***
 
