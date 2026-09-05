@@ -78,3 +78,11 @@ camelCase
 * When declaring variables at the top of the script, public variables are declared first, and then private variables are declared below the public variables.
 
 ***
+
+## Model Rigging Naming Conventions
+**Deformation Joints**
+
+snake_case
+* end with the suffix "jnt" e.g. head_jnt
+* chain of joints should be numbered 01, 02, 03 etc. e.g. neck_01_jnt, neck_02_jnt etc.
+* Label joints on the left and right with L and R e.g. hand_L_jnt, finger_02_R_jnt etc.
