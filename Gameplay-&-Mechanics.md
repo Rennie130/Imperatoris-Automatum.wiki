@@ -1,4 +1,4 @@
-_* What does combat interactions look like? Knockback? Does player have Knockback when it receives damage from enemy? etc._
+* What does combat interactions look like? Knockback? Does player have Knockback when it receives damage from enemy? etc._
 
 # Core Mechanics
 ## Dual-Control System
