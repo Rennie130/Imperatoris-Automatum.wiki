@@ -1,3 +1,5 @@
+_* What does combat interactions look like? Knockback? Does player have Knockback when it receives damage from enemy? etc._
+
 # Core Mechanics
 ## Dual-Control System
 The player alternates between two roles:
