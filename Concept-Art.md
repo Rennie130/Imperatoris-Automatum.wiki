@@ -15,13 +15,13 @@ Initial Emperor Concepts:
 <img width="350" height="400" alt="EmperorSemi-FinalConcept" src="https://github.com/user-attachments/assets/6626d13a-23b4-4a44-913f-8fb0e1276403" />
 
 ***
-
+## Emperor - Gallienus
 Emperor Turnaround:
 
 <img width="800" height="400" alt="EmperorTurnaround" src="https://github.com/user-attachments/assets/a0e2adef-ab4a-4ae1-a162-a0485c3e2b09" />
 
 ***
-
+## Mech - Vulcani
 Mech Concepts:
 
 <img width="378" height="428" alt="MechConcept" src="https://github.com/user-attachments/assets/9863b1c8-f97f-4324-a49a-3a4550e9272f" />
@@ -36,7 +36,7 @@ Mech Turnaround:
 <img width="800" height="400" alt="MechTurnaround" src="https://github.com/user-attachments/assets/b1f29d8e-17fd-492a-a9df-898af2fdf6cd" />
 
 ***
-
+## Enemies
 Enemy Concepts
 
 <img width="350" height="400" alt="EnemyPeopleDesignConcept" src="https://github.com/user-attachments/assets/c72fccf3-48b5-48a7-9441-cc39d85d4b99" />
