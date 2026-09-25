@@ -1,7 +1,17 @@
 # Asset List
+## Character Assets
+* Export and Import setting:
+- In Maya, set the project units to Meters.
+- Export as an .FBX file - use export selection settings.
+- Adjust the advanced FBX export setting: in units, uncheck "automatic" and set file units to convert to "centimeters".
+- In Unity, make sure "convert units" is checked. 
 
-## Art, Models, and Textures
-### Character Assets
+### Emperor - Gallienus
+**Model**
+**Texture**
+
+### Mech - Vulcani
+**Model**
 - Mech Model: Mech.fbx
 <img width="237.6" height="286.4" alt="Screenshot_2026-05-01_202425" src="https://github.com/user-attachments/assets/a275e346-5857-412f-8bce-046eba9a73cb" />
 <img width="134.21" height="286" alt="Screenshot_2026-05-01_202436" src="https://github.com/user-attachments/assets/6b438b3b-8e10-4a34-9c06-b438b1136de1" />
@@ -15,6 +25,23 @@ In game screenshots:
 - Enemy
 <img width="537.6" height="252.8" alt="Screenshot 2026-05-09 222942" src="https://github.com/user-attachments/assets/e492aa8f-34a3-4b3a-b4e7-bb3a6d613f55" />
 
+**Texture**
+
+### Enemy - Basic Model
+**Model**
+**Texture**
+
+### Facade Buildings
+**Models**
+**Texture - Trim Sheet**
+
+### Temple
+**Model**
+**Texture**
+
+### Destructible Buildings
+**Models**
+**Textures**
 ***
 
 ### Environment Assets
