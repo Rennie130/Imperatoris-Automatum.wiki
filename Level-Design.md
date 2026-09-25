@@ -12,6 +12,7 @@ There is only one stage implemented into the game as of the prototype.
 * Zones are blocked off by a blockade. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
 
 ## Legend
+* Update with new level info/layout. 
 Green: Temple
 
 Red: Enemy location
@@ -28,9 +29,6 @@ Black: Blocked path
 
 ## Level Layout
 Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
-
-
-* Update with new level info/layout. 
 
 ### Zone 1 - Tutorial
 * Zone 1 acts as a tutorial level, allowing players to familiarise themselves with the controls and the mechanics of the game.
