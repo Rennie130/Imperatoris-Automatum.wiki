@@ -1,6 +1,8 @@
 
 *Update with new level info. Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
 
+* Each Zone is blocked off by a blockade. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
+
 # General Info
 Levels in Imperatoris Automatum take place across the city of Rome, each stage intending to take place in the different Districts of Rome that you must protect.
 
