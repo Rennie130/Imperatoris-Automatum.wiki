@@ -111,6 +111,9 @@ The Automatum is the Imperator's main combat tool and acts as the physical embod
 * Automatum acts as the frontline distraction and damage source
 
 ## Enemy
+### Spawning
+**Zones**
+
 ### Movement
 **Patrol State**
 
@@ -120,6 +123,9 @@ The Automatum is the Imperator's main combat tool and acts as the physical embod
 **Combat Style**
 
 ## Boss Enemy
+### Spawning
+**Final Zone**
+* The Boss enemy will spawn on a specific spawn point in the final Zone.
 ### Movement
 **Patrol State**
 
