@@ -7,8 +7,8 @@
 - In Unity, make sure "convert units" is checked. 
 
 ### Emperor - Gallienus
-**Model**
-**Texture**
+* **Model**
+* **Texture**
 
 ### Mech - Vulcani
 **Model**
@@ -28,20 +28,20 @@ In game screenshots:
 **Texture**
 
 ### Enemy - Basic Model
-**Model**
-**Texture**
+* **Model**
+* **Texture**
 
 ### Facade Buildings
-**Models**
-**Texture - Trim Sheet**
+* **Models**
+* **Texture - Trim Sheet**
 
 ### Temple
-**Model**
-**Texture**
+* **Model**
+* **Texture**
 
 ### Destructible Buildings
-**Models**
-**Textures**
+* **Models**
+* **Textures**
 ***
 
 ### Environment Assets
