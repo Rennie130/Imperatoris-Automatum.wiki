@@ -8,7 +8,7 @@ There is only one stage implemented into the game as of the prototype.
 ***
 # District One
 
-District One acts as a tutorial level, allowing players to familiarise themselves with the controls and the mechanics of the game.
+
 
 ## Legend
 Green: Temple
@@ -29,11 +29,15 @@ Black: Blocked path
 Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
 
 * Each Zone is blocked off by a blockade. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
+* Update with new level info/layout. 
 
 ### Zone 1 - Tutorial
-*Update with new level info. 
+* Zone 1 acts as a tutorial level, allowing players to familiarise themselves with the controls and the mechanics of the game.
+
 ### Zone 2 - The Forum
+
 ### Zone 3 - 
+
 ### Zone 4 - Final Boss Zone
 * Multiple temples. 
 
