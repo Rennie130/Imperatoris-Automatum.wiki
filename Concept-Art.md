@@ -37,8 +37,11 @@
 
 ***
 ### Final Concept and Colours:
-
-- Still need to decide on colours and draw a final concept with colour.
+- The head will be a stone or brick statue.
+- The body skeleton is wooden with metal armour. 
+- The crest on the helmet is red-dyed horse hair.
+- The belt will be leather with a metal buckle.
+- Loin cloth will have a purple trim.
 
 ### Mech Turnaround:
 
