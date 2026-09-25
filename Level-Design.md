@@ -7,8 +7,9 @@ There is only one stage implemented into the game as of the prototype.
 
 ***
 # District One - Level 1
-* Currently, the game scope only accomodates 1 level, which is District One.
-
+* Currently, the game scope only accomodates 1 level, District One, which is split up into multiple subsections called "Zones".
+* Each Zone spawns a preset wave of enemies which the player is required to defeat before moving onto the next Zone.
+* Zones are blocked off by a blockade. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
 
 ## Legend
 Green: Temple
@@ -28,7 +29,7 @@ Black: Blocked path
 ## Level Layout
 Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
 
-* Each Zone is blocked off by a blockade. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
+
 * Update with new level info/layout. 
 
 ### Zone 1 - Tutorial
