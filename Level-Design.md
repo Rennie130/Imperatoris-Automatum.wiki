@@ -7,7 +7,7 @@ There is only one stage implemented into the game as of the prototype.
 
 ***
 # District One - Level 1
-
+* Currently, the game scope only accomodates 1 level, which is District One.
 
 
 ## Legend
