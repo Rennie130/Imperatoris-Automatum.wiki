@@ -27,8 +27,11 @@ Black: Blocked path
 
 <img width="692" height="766" alt="image" src="https://github.com/user-attachments/assets/a13b111f-6f68-4faa-b0b6-2d51b72d61bf" />
 
-## Level Layout
-Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
+## Level Design
+* Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
+* Talk about parkour obstacles for Emperor
+* Mention filler facade buildings vs. destructible buildings.
+* Differentiate between temples and destructible buildings. 
 
 ### Zone 1 - Tutorial
 * Zone 1 acts as a tutorial level, allowing players to familiarise themselves with the controls and the mechanics of the game.
