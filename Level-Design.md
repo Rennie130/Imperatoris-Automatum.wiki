@@ -1,8 +1,3 @@
-
-*Update with new level info. Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
-
-* Each Zone is blocked off by a blockade. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
-
 # General Info
 Levels in Imperatoris Automatum take place across the city of Rome, each stage intending to take place in the different Districts of Rome that you must protect.
 
@@ -30,7 +25,20 @@ Black: Blocked path
 
 <img width="692" height="766" alt="image" src="https://github.com/user-attachments/assets/a13b111f-6f68-4faa-b0b6-2d51b72d61bf" />
 
-## Design Philosophy
+## Level Layout
+Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
+
+* Each Zone is blocked off by a blockade. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
+
+### Zone 1 - Tutorial
+*Update with new level info. 
+### Zone 2 - The Forum
+### Zone 3 - 
+### Zone 4 - Final Boss Zone
+* Multiple temples. 
+
+***
+# Design Philosophy
 
 * When creating the layout for District One, maps from games such as Dynasty Warriors came to mind.
 
