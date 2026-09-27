@@ -6,7 +6,7 @@
 - Adjust the advanced FBX export setting: in units, uncheck "automatic" and set file units to convert to "centimeters".
 - In Unity, make sure "convert units" is checked. 
 
-*Guidelines for importing textures into unity
+* Guidelines for importing textures into unity
 - Ensure texture files are saved as PNG
 - Place in the "Materials" Asset folder in a necessary subfolder of your choosing
 - Set max size of texture file
