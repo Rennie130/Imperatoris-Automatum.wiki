@@ -1,14 +1,36 @@
 # Asset List
 ## Character Assets
-* Export and Import setting:
+* Guidelines for exporting and importing models from Maya to Unity:
 - In Maya, set the project units to Meters.
 - Export as an .FBX file - use export selection settings.
 - Adjust the advanced FBX export setting: in units, uncheck "automatic" and set file units to convert to "centimeters".
 - In Unity, make sure "convert units" is checked. 
 
+*Guidelines for importing textures into unity
+- Ensure texture files are saved as PNG
+- Place in the "Materials" Asset folder in a necessary subfolder of your choosing
+- Set max size of texture file
+- If texture uses Alpha channel
+  - Ensure "Alpha Source" is set to "Input Texture Alpha"
+  - Tick "Alpha is Transparency"
+- Apply texture to material of mesh
+- If backface culling needs to be turned off
+  - Set material shader to Custom -> CullOffTransparency
+
 ### Emperor - Gallienus
 * **Model**
+<img width="403" height="626" alt="image" src="https://github.com/user-attachments/assets/e23fc304-61a6-4012-a4d9-2e3b5d87bea6" />
+<img width="228" height="632" alt="image" src="https://github.com/user-attachments/assets/1818d8d6-49bc-4910-912b-22337ecb9407" />
+<img width="339" height="624" alt="image" src="https://github.com/user-attachments/assets/0fbba199-09a5-468e-828e-e38be4a8afc8" />
+
 * **Texture**
+<img width="512" height="512" alt="Gallienus_Body" src="https://github.com/user-attachments/assets/83c3aad2-342f-4284-943a-fe6ee2eb93bd" />
+<img width="512" height="512" alt="Gallienus_Clothes" src="https://github.com/user-attachments/assets/f767a09c-9d9d-422e-a2f4-6cc35887a3ad" />
+<img width="512" height="512" alt="Gallienus_Face" src="https://github.com/user-attachments/assets/596930be-569b-4068-994a-f07b4914846f" />
+
+* **In-Game**
+<img width="384" height="530" alt="image" src="https://github.com/user-attachments/assets/35cd8039-fc9a-45b0-bab5-42479e370abe" />
+
 
 ### Mech - Vulcani
 **Model**
