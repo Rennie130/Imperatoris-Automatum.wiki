@@ -236,3 +236,43 @@ CollateralDamageZone.cs
 * Damages only the Imperator, not the Automatum.
 
 ***
+## Rigging
+
+### Creating rig skeleton
+
+**Use the create joints tool and create necessary joints along the model**
+- Ensure you have a Root joint set at 0,0,0 in the scene
+- Ensure that joints have been correctly positioned on the model, snap to projected center can help with this
+- If joints are too small/large you can use the Radius setting to adjust their size to help with visibility
+
+**Create your joint hierarchy**
+- Go through and parent your joints to one another in a chain the makes sense for the model
+- Root joint MUST be the top of the hierarchy 
+- If you need to adjust joint locations after parenting use the "D" hotkey to help move them in isolation of the rest of the skeleton
+- Ensure your joints have clear and consistent names
+<img width="613" height="755" alt="image" src="https://github.com/user-attachments/assets/745f86e0-a5e7-40d5-a7c0-0d5b45ae8c23" />
+
+**Joint Orientation**
+- Select joints and use Display -> Transform Display -> Local Rotation Axes to see the joint orientation (re-do this to hide them again)
+- Freeze transforms of the joints first
+- Use the Orient joint tool settings to correctly set up orientation
+- Recommend watching the relevant sections of this video for more precise instructions https://youtu.be/FN05iGspldI?list=PLgala72Uap1p0U_nBa20OzBx7yC0NOYJW&t=112
+
+**Rotation Order**
+- Use the attribute editor to set the rotation order
+- The Gallienus rig uses XYZ for limbs and accessories and YZX for the hip up to the head
+
+**Mirror Joints**
+- Use the mirror joint tool options
+- use the settings YZ, Behaviour
+- Assuming your names label left/right use the replace name option to quickly rename the mirrored joints to the correct side
+
+**Bind Mesh**
+- Freeze transforms and delete history of the mesh
+- Use the bind skin options
+- Max influences must be set no higher than 4 for Unity
+- Gallienus rig used these settings
+<img width="551" height="374" alt="image" src="https://github.com/user-attachments/assets/ff4282d3-59b2-46fa-9da4-d790c64b6aee" />
+
+**Adjust the skin weights through weight painting**
+ 
