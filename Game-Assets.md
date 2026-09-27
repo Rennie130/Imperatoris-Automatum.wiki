@@ -1,12 +1,12 @@
 # Asset List
 ## Character Assets
-* Guidelines for exporting and importing models from Maya to Unity:
+* **Guidelines for exporting and importing models from Maya to Unity:**
 - In Maya, set the project units to Meters.
 - Export as an .FBX file - use export selection settings.
 - Adjust the advanced FBX export setting: in units, uncheck "automatic" and set file units to convert to "centimeters".
 - In Unity, make sure "convert units" is checked. 
 
-* Guidelines for importing textures into unity
+* **Guidelines for importing textures into unity**
 - Ensure texture files are saved as PNG
 - Place in the "Materials" Asset folder in a necessary subfolder of your choosing
 - Set max size of texture file
