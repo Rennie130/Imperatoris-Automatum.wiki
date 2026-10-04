@@ -6,6 +6,39 @@
 - Adjust the advanced FBX export setting: in units, uncheck "automatic" and set file units to convert to "centimeters".
 - In Unity, make sure "convert units" is checked. 
 
+* **Guidelines for exporting and importing Character models with rigs from Maya to Unity:**
+- Follow above guidelines in addition to these
+- Select all of the character mesh and the root bone ONLY. Do not select controls.
+- Ensure the following FBX settings are checked
+<img width="660" height="265" alt="image" src="https://github.com/user-attachments/assets/40765473-7605-473b-8f09-b57a4327ca4b" />
+
+<img width="629" height="345" alt="image" src="https://github.com/user-attachments/assets/fad41880-ed3e-45ff-94e7-531eeec432d9" />
+
+<img width="627" height="421" alt="image" src="https://github.com/user-attachments/assets/3f80c23b-45d9-444e-99a7-24c55501dc6f" />
+
+- These should allow for proper exports with the joint system and mesh in tact
+
+- Import the file into Unity
+- Select the FBX from the project window to change the import settings
+- Under the Rig tab choose "Humanoid" for any human characters and "generic" for non humanoids
+- Select "Create From This Model" to create an animation Avatar and apply
+- Unity can sometimes incorrectly use the root bone as the hips or miss certain joints in their humanoid system press "Configure" under Avatar Definition and check that all bones are correctly assigned.
+- Press apply when you are done configuring the import settings
+
+
+
+* **Guidelines for exporting and importing animation from Maya to Unity:**
+- Generally follow the above guidance with some differences
+- ONLY select the root joint to export as an FBX. Do not select any mesh or controls
+- Ensure "Bake Animation" is checked under the Bake Animation tab and correctly contains your entire animation length
+- Import the animation FBX
+- In the Rigging import settings match the animation type to the target model's animation type (Humanoid animation for a humanoid character etc)
+= Under "Avatar Definition" choose "Copy From Other Avatar" and select the avatar you are assigning the animation to
+- In the "Animation" tab you can rename your animation clip and adjust other settings for the animation sequence
+- Apply these changes when you are done
+
+
+
 * **Guidelines for importing textures into unity**
 - Ensure texture files are saved as PNG
 - Place in the "Materials" Asset folder in a necessary subfolder of your choosing
