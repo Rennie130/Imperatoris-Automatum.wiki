@@ -25,3 +25,17 @@ Imperatoris Automatum aims to follow typical texturing standards of games from t
 - Avoid modern post processing effects
 - Bake lighting
 ***
+
+## Shaders and Post Processing
+Imperatoris Automatum aims to convey a consistent aesthetic to mimic the style of PS2 era games.
+### Render Texture
+* Size: 640x480
+* No Anti-Aliasing
+* Colour Format: R16G16B16A16_SFLOAT
+* Depth Stencil Format: D24_UNORM_S8_UINT
+* Filter Mode: Bilinear
+
+### Post Processing
+* **Depth of Field:** Focus Distance - 1; Aperture - 9.3; Focal Length - 33
+* **Colour Grading:** Saturation - -15; Contrast - 15
+* **Grain:** Coloured - Enabled; Intensity - 0.1; Size - 0.5
