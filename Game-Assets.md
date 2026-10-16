@@ -20,10 +20,13 @@
 
 - Import the file into Unity
 - Select the FBX from the project window to change the import settings
-- Under the Rig tab choose "Humanoid" for any human characters and "generic" for non humanoids
-- Select "Create From This Model" to create an animation Avatar and apply
-- Unity can sometimes incorrectly use the root bone as the hips or miss certain joints in their humanoid system press "Configure" under Avatar Definition and check that all bones are correctly assigned.
+- Ensure the animation type is set to "Generic" under the Rig tab.
 - Press apply when you are done configuring the import settings
+
+* **Creating Animator**
+- If there is no animator already set up for the model, you need to create one. In the "Animations" Folder, right click and create an Animator Controller. 
+- Attach an Animator component to the base model inside the prefab.
+- Attach the created Animator Controller to the Animator component on the base model inside the prefab. 
 
 
 
@@ -32,11 +35,9 @@
 - ONLY select the root joint to export as an FBX. Do not select any mesh or controls
 - Ensure "Bake Animation" is checked under the Bake Animation tab and correctly contains your entire animation length
 - Import the animation FBX
-- In the Rigging import settings match the animation type to the target model's animation type (Humanoid animation for a humanoid character etc)
-= Under "Avatar Definition" choose "Copy From Other Avatar" and select the avatar you are assigning the animation to
+- In the Rigging import settings match the animation type to the target model's animation type (Generic).
 - In the "Animation" tab you can rename your animation clip and adjust other settings for the animation sequence
 - Apply these changes when you are done
-
 
 
 * **Guidelines for importing textures into unity**
