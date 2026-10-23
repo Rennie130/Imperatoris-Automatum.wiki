@@ -38,6 +38,7 @@
 - In the Rigging import settings match the animation type to the target model's animation type (Generic).
 - In the "Animation" tab you can rename your animation clip and adjust other settings for the animation sequence
 - Apply these changes when you are done
+- Lastly, add the imported animation to the correct animator.
 
 
 * **Guidelines for importing textures into unity**
