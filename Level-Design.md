@@ -7,9 +7,9 @@ There is only one stage implemented into the game as of the prototype.
 
 ***
 # District One - Level 1
-* Currently, the game scope only accomodates 1 level, District One, which is split up into multiple subsections called "Zones".
+* Currently, the game scope only accommodates 1 level, District One, which is split up into multiple subsections called "Zones".
 * Each Zone spawns a preset wave of enemies which the player is required to defeat before moving onto the next Zone.
-* Zones are blocked off by a blockade. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
+* Zones are blocked off by a blockade wall. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
 
 ## Legend
 * Update with new level info/layout. 
@@ -28,20 +28,20 @@ Black: Blocked path
 <img width="692" height="766" alt="image" src="https://github.com/user-attachments/assets/a13b111f-6f68-4faa-b0b6-2d51b72d61bf" />
 
 ## Level Design
-* Mention the use of invisible colliders on an isolated layer to prevent the mech from moving under ledges, etc., but allows the player to still use them. 
+* In the case where we encounter a bug that flings the Mech into space as his collider moves under a ledge, we will block off the ledge with an invisible collider on an isolated layer. This layer will be turned on for the Mech, but turned off for the player, allowing the player to still traverse that territory. 
 * Talk about parkour obstacles for Emperor
-* Mention filler facade buildings vs. destructible buildings.
-* Differentiate between temples and destructible buildings. 
+* The level is made up of 2 types of buildings: facade buildings and destructible buildings.
+- Facade buildings are decorative filler buildings that enclose the Zones. They are there to prevent players from leaving the map and provide context for the Ancient Roman time period. 
+- Destructible buildings and temples are buildings that affect the overall district health. They are attacked by enemies and require protection. If all the destructible buildings in the level are destroyed, the game is over.
 
 ### Zone 1 - Tutorial
-* Zone 1 acts as a tutorial level, allowing players to familiarise themselves with the controls and the mechanics of the game.
+* Zone 1 acts as a tutorial level, allowing players to familiarise themselves with the controls and the mechanics of the game. This Zone will have the fewest enemies, with only 1 wave. 
 
-### Zone 2 - The Forum
+### Zone 2 - 5
+* These Zones have various levels of difficulty and waves, slowly directing the player towards the last Zone. 
 
-### Zone 3 - 
-
-### Zone 4 - Final Boss Zone
-* Multiple temples. 
+### Zone 6 - Final Boss Zone
+* This Zone has multiple temples and numerous waves of enemies, making it the most difficult of all the Zones. Once the last wave of enemies in this Zone is defeated, the player has completed the level and can progress to the next level.
 
 ***
 # Design Philosophy
