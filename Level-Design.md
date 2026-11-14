@@ -14,6 +14,7 @@ There is only one stage implemented into the game as of the prototype.
 ## Legend
 
 <img width="519" height="467" alt="Level Layout" src="https://github.com/user-attachments/assets/5f0c4233-0d10-4a35-9e8b-c9406cafd519" />
+
 Yellow: Zone 1
 Blue: Zone 2
 Green: Zone 3
@@ -43,6 +44,7 @@ Dark Blue: Zone 6 (Final Zone)
 * We wanted a more linear progression, since players in the past have been confused by the direction of play. We also wanted clearer, dedicated Zones for the enemies to patrol, which required the Zones to be more enclosed. 
 
 <img width="556" height="414" alt="ForumMap" src="https://github.com/user-attachments/assets/d8bafdf1-f653-4b7a-b037-cc74b6d9cb3b" />
+
 _Encarta Reference Library 2002. "Forum"_
 
 ## Previous Iterations
