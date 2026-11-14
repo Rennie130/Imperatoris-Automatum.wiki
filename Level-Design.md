@@ -16,10 +16,15 @@ There is only one stage implemented into the game as of the prototype.
 <img width="519" height="467" alt="Level Layout" src="https://github.com/user-attachments/assets/5f0c4233-0d10-4a35-9e8b-c9406cafd519" />
 
 Yellow: Zone 1
+
 Blue: Zone 2
+
 Green: Zone 3
+
 Purple: Zone 4
+
 Red: Zone 5
+
 Dark Blue: Zone 6 (Final Zone)
 
 ## Level Design
