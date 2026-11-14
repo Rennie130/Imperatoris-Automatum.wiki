@@ -12,24 +12,18 @@ There is only one stage implemented into the game as of the prototype.
 * Zones are blocked off by a blockade wall. Once the Zone is cleared, the blockade is destroyed, revealing the next Zone's entry.
 
 ## Legend
-* Update with new level info/layout. 
-Green: Temple
 
-Red: Enemy location
-
-Blue: Player location
-
-Purple: Mech location
-
-Orange: Enemy attached to wave spawner
-
-Black: Blocked path
-
-<img width="692" height="766" alt="image" src="https://github.com/user-attachments/assets/a13b111f-6f68-4faa-b0b6-2d51b72d61bf" />
+<img width="519" height="467" alt="Level Layout" src="https://github.com/user-attachments/assets/5f0c4233-0d10-4a35-9e8b-c9406cafd519" />
+Yellow: Zone 1
+Blue: Zone 2
+Green: Zone 3
+Purple: Zone 4
+Red: Zone 5
+Dark Blue: Zone 6 (Final Zone)
 
 ## Level Design
 * In the case where we encounter a bug that flings the Mech into space as his collider moves under a ledge, we will block off the ledge with an invisible collider on an isolated layer. This layer will be turned on for the Mech, but turned off for the player, allowing the player to still traverse that territory. 
-* Talk about parkour obstacles for Emperor
+* A cluster of buildings has been placed in the middle of most Zones, creating a vantage point for the Emperor. To access these roofs, small obstacles have been placed across the map, with a focus on the middle clusters. This allows for some light parkour.
 * The level is made up of 2 types of buildings: facade buildings and destructible buildings.
 - Facade buildings are decorative filler buildings that enclose the Zones. They are there to prevent players from leaving the map and provide context for the Ancient Roman time period. 
 - Destructible buildings and temples are buildings that affect the overall district health. They are attacked by enemies and require protection. If all the destructible buildings in the level are destroyed, the game is over.
@@ -45,19 +39,24 @@ Black: Blocked path
 
 ***
 # Design Philosophy
+* Our final District One level was inspired by the real layout of the Roman Forum. 
+* We wanted a more linear progression, since players in the past have been confused by the direction of play. We also wanted clearer, dedicated Zones for the enemies to patrol, which required the Zones to be more enclosed. 
 
-* When creating the layout for District One, maps from games such as Dynasty Warriors came to mind.
+<img width="556" height="414" alt="ForumMap" src="https://github.com/user-attachments/assets/d8bafdf1-f653-4b7a-b037-cc74b6d9cb3b" />
+_Encarta Reference Library 2002. "Forum"_
+
+* When creating the original test layout for District One, maps from games such as Dynasty Warriors came to mind.
 
 <img width="504" height="494" alt="image" src="https://github.com/user-attachments/assets/45df5ff7-f303-4a29-a62e-905eb7e729ac" />
 
-* The main idea was to create multiple connected zones for the player to travel between, each zone containing a temple that needs protecting from enemies in that location. Further along in development the intent is to have the player continuously navigate through the stage and respond to threats as they spawn into the level.
+* The main idea was to create multiple connected zones for the player to travel between, each zone containing a temple that needs protecting from enemies in that location. Further along in development, the intent is to have the player continuously navigate through the stage and respond to threats as they spawn into the level.
 There also needed to be action in between the main zones of the stage, so enemies have also been placed in sections with downtime.
 
 * Since the player is vulnerable to the enemies and has no way of attacking back without the mech, the level has been designed in a way for the player to be able to reach higher ground around enemies to create space between them and the enemy and safely use the Automatum for combat.
 
 ***
 ### Tutorial
-As District One is intended to be a tutorial, thought has been put into creating scenarios that introduce mechanics to the player. 
+As District One was intended to be a tutorial, thought has been put into creating scenarios that introduce mechanics to the player. 
 
 
 * In the starting zone the player must use the jump to progress with the rest of the level.
